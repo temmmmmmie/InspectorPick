@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <ProjectOutputs />
+  <ContentFiles>
+    <ContentFile>
+      <FullPath>C:\Users\Jasmine\Desktop\InspectorPick\DirectX\External\Library\Engine\debug.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\Jasmine\Desktop\InspectorPick\DirectX\External\Library\Engine\decal.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\Jasmine\Desktop\InspectorPick\DirectX\External\Library\Engine\flipbook.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\Jasmine\Desktop\InspectorPick\DirectX\External\Library\Engine\func.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\Jasmine\Desktop\InspectorPick\DirectX\External\Library\Engine\Pick.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\Jasmine\Desktop\InspectorPick\DirectX\External\Library\Engine\light.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\Jasmine\Desktop\InspectorPick\DirectX\External\Library\Engine\particle.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\Jasmine\Desktop\InspectorPick\DirectX\External\Library\Engine\particle_tick.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\Jasmine\Desktop\InspectorPick\DirectX\External\Library\Engine\postprocess.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\Jasmine\Desktop\InspectorPick\DirectX\External\Library\Engine\skybox.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\Jasmine\Desktop\InspectorPick\DirectX\External\Library\Engine\sprite.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\Jasmine\Desktop\InspectorPick\DirectX\External\Library\Engine\std3d.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\Jasmine\Desktop\InspectorPick\DirectX\External\Library\Engine\std3d_deferred.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\Jasmine\Desktop\InspectorPick\DirectX\External\Library\Engine\struct.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\Jasmine\Desktop\InspectorPick\DirectX\External\Library\Engine\test.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\Jasmine\Desktop\InspectorPick\DirectX\External\Library\Engine\tile.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\Jasmine\Desktop\InspectorPick\DirectX\External\Library\Engine\value.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\Jasmine\Desktop\InspectorPick\DirectX\External\Library\Engine\volumemesh.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\Jasmine\Desktop\InspectorPick\DirectX\External\Library\Engine\merge.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\Users\Jasmine\Desktop\InspectorPick\DirectX\External\Library\Engine\std2d.cso</FullPath>
+    </ContentFile>
+  </ContentFiles>
+  <SatelliteDlls />
+  <NonRecipeFileRefs />
+</Project>
